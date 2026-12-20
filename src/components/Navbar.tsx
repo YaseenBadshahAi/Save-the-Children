@@ -326,7 +326,7 @@ export function Navbar() {
               type="button"
               onClick={() => setMobileOpen(true)}
               aria-label="Open menu"
-              className="w-10 h-10 rounded-full bg-gradient-to-r from-[#E4002B] to-[#C80025] flex items-center justify-center text-white shadow-[0_4px_12px_rgba(228,0,43,0.28)]"
+              className="w-10 h-10 rounded-full bg-white flex items-center justify-center text-[#E4002B] shadow-[0_4px_12px_rgba(0,0,0,0.25)]"
             >
               <Menu className="w-[18px] h-[18px]" aria-hidden="true" />
             </button>
