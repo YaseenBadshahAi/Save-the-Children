@@ -164,7 +164,7 @@ export function Navbar() {
   return (
     <>
       <header
-        className={`sticky top-0 z-50 h-[84px] w-full transition-all duration-300 ${
+        className={`navbar-main sticky top-0 z-50 h-[84px] w-full transition-all duration-300 ${
           scrolled
             ? 'bg-white/55 backdrop-blur-2xl border-b border-[#E4002B]/12 shadow-[0_8px_32px_rgba(228,0,43,0.08)]'
             : 'bg-white/35 backdrop-blur-xl border-b border-white/50'
@@ -181,7 +181,7 @@ export function Navbar() {
               <span className="inline-flex items-center justify-center w-[32px] h-[32px] rounded-full shrink-0 bg-gradient-to-b from-white to-[#FDECEE] border border-[#E4002B]/18 shadow-[0_2px_6px_rgba(228,0,43,0.12),inset_0_1px_1px_rgba(255,255,255,0.9)] transition-transform duration-300 group-hover:scale-105">
                 <BrandLogoMark size={24} variant="bare" />
               </span>
-              <span className="font-display font-bold text-[16px] xl:text-[18px] tracking-[-0.02em] whitespace-nowrap">
+              <span className="navbar-brand-text font-display font-bold text-[16px] xl:text-[18px] tracking-[-0.02em] whitespace-nowrap">
                 {SITE_INFO.name}
               </span>
             </Link>
