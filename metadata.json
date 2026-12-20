@@ -1,0 +1,6 @@
+{
+  "name": "Save the Children",
+  "description": "Official NGO website prototype for Save the Children — working every day so children can survive, learn, and be protected.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
