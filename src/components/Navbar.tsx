@@ -164,10 +164,10 @@ export function Navbar() {
   return (
     <>
       <header
-        className={`sticky top-0 z-50 h-[84px] w-full transition-all duration-300 ${
+        className={`sticky top-0 z-50 h-[84px] w-full transition-all duration-300 bg-gradient-to-r from-[#E4002B] to-[#B30022] shadow-[0_8px_32px_rgba(228,0,43,0.28)] ${
           scrolled
-            ? 'bg-white/55 backdrop-blur-2xl border-b border-[#E4002B]/12 shadow-[0_8px_32px_rgba(228,0,43,0.08)]'
-            : 'bg-white/35 backdrop-blur-xl border-b border-white/50'
+            ? 'lg:bg-none lg:bg-white/55 lg:backdrop-blur-2xl lg:border-b lg:border-[#E4002B]/12 lg:shadow-[0_8px_32px_rgba(228,0,43,0.08)]'
+            : 'lg:bg-none lg:bg-white/35 lg:backdrop-blur-xl lg:border-b lg:border-white/50 lg:shadow-none'
         }`}
       >
         <div className="container-stc h-full flex items-center justify-between gap-3">
