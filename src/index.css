@@ -208,3 +208,23 @@
   transform: translateY(-2px) scale(1.04);
 }
 
+
+/* iPhone 7 Plus (414x736) and similar 400-430px phones: old Safari
+   backdrop-blur / translucent colors can make navbar text invisible */
+@media (min-width: 400px) and (max-width: 430px) {
+  .navbar-main {
+    background: #ffffff !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    border-bottom: 2px solid #e4002b !important;
+    height: 72px !important;
+  }
+  .navbar-main .container-stc {
+    padding-left: 10px;
+    padding-right: 10px;
+    gap: 8px;
+  }
+  .navbar-brand-text {
+    font-size: 14px !important;
+  }
+}
