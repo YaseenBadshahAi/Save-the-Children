@@ -164,7 +164,11 @@ export function Navbar() {
   return (
     <>
       <header
-        className="sticky top-0 z-50 h-[84px] w-full bg-[#E4002B] shadow-[0_8px_32px_rgba(228,0,43,0.28)]"
+        className={`sticky top-0 z-50 h-[84px] w-full transition-all duration-300 ${
+          scrolled
+            ? 'bg-white/55 backdrop-blur-2xl border-b border-[#E4002B]/12 shadow-[0_8px_32px_rgba(228,0,43,0.08)]'
+            : 'bg-white/35 backdrop-blur-xl border-b border-white/50'
+        }`}
       >
         <div className="container-stc h-full flex items-center justify-between gap-3">
           {/* Left: Glassy Home-style brand pill housing the uploaded Save the Children logo */}
@@ -326,7 +330,7 @@ export function Navbar() {
               type="button"
               onClick={() => setMobileOpen(true)}
               aria-label="Open menu"
-              className="w-10 h-10 rounded-full bg-white flex items-center justify-center text-[#E4002B] shadow-[0_4px_12px_rgba(0,0,0,0.25)]"
+              className="w-10 h-10 rounded-full bg-gradient-to-r from-[#E4002B] to-[#C80025] flex items-center justify-center text-white shadow-[0_4px_12px_rgba(228,0,43,0.28)]"
             >
               <Menu className="w-[18px] h-[18px]" aria-hidden="true" />
             </button>
